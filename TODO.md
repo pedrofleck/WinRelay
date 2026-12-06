@@ -20,8 +20,8 @@ Keep this file in sync with `AGENTS.md` after every completed task.
 - [x] Add xUnit test suite (`tests/WinRelay.Rpc.Tests/`) and `SECURITY.md` engine transparency document
 - [x] Audit & harden `WinRelay.Rpc` against `docs/transmission/rpc-spec.md` (HTTP `401` fast-fail, mid-session `409` token refresh, CSRF-disabled dialect persistence, legacy `kebab-case` keys/fields, acronym `snake_case` normalization, null-safe table parsing, and expanded xUnit coverage)
 
-## Step 2 — WinUI 3 Shell & `TorrentStore` (`v0.2.x`) - Next Up
-- [ ] Implement `TorrentStore` in `WinRelay.Core` keyed by `hash_string` with secondary `id -> hash_string` map, initial full sync, `recently_active` deltas, and 60 s full-refresh safeguard
+## Step 2 — WinUI 3 Shell & `TorrentStore` (`v0.2.x`) 🚧 In Progress
+- [x] Implement `TorrentStore` in `WinRelay.Core` keyed by `hash_string` with secondary `id -> hash_string` map, initial full sync, `recently_active` deltas, and 60 s full-refresh safeguard (`src/WinRelay.Core/Store/ITorrentStore.cs`, `TorrentStore.cs`, `TorrentStoreModels.cs`, `tests/WinRelay.Rpc.Tests/TorrentStoreTests.cs`)
 - [ ] Implement power-aware polling scheduler (throttled when idle, paused when minimized to tray)
 - [ ] Build main shell in `MainWindow.xaml` (Mica Base, 48 DIPs TitleBar, compact `CommandBar`, `AutoSuggestBox`, collapsible `NavigationView`, virtualized `ListView`, minimal status footer)
 - [ ] Display clear "Powered by Transmission" engine/connection badge in the footer & About view for user transparency
