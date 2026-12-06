@@ -69,6 +69,7 @@ networking, hidden network calls, telemetry, or third-party ad/tracking SDKs.
 
 ### Step 2 Progress (`WinRelay.Core`)
 - `src/WinRelay.Core/Store/TorrentStoreModels.cs`, `ITorrentStore.cs`, `TorrentStore.cs` — Thread-safe in-memory store keyed by case-insensitive `hash_string`, maintaining a secondary `Dictionary<int, string>` (`id -> hash_string`) for `recently_active` removals, initial full `torrent_get` + `session_get` sync (`ConnectAsync`), incremental `recently_active` deltas (`PollAsync`), and a 60 s full-refresh safeguard against delta drift, with unit tests in `tests/WinRelay.Rpc.Tests/TorrentStoreTests.cs`.
+- `src/WinRelay.Core/Polling/PollingModels.cs`, `IPollingScheduler.cs`, `PollingScheduler.cs` — Power-aware polling scheduler (`Active` 2 s foreground, `Throttled` 5 s background, `Idle` 10 s when no transfers are active, `Paused` with zero timer wakeups when minimized to tray, and exponential error backoff capped at 30 s), with deterministic unit tests in `tests/WinRelay.Rpc.Tests/PollingSchedulerTests.cs`.
 
 ---
 
