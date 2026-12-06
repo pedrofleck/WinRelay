@@ -1,8 +1,7 @@
 namespace WinRelay.Rpc;
 
 /// <summary>
-/// Marker type for the <c>WinRelay.Rpc</c> library.
-/// Step 1 will add the Transmission JSON-RPC 2.0 and legacy RPC client implementation here.
+/// Metadata and version constants for the <c>WinRelay.Rpc</c> library.
 /// </summary>
 public static class RpcLibraryInfo
 {
