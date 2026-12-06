@@ -1,0 +1,25 @@
+<Project>
+  <!--
+    Repository-wide build settings applied to every project under this folder.
+    Keep project-specific settings inside each .csproj.
+  -->
+  <PropertyGroup>
+    <!-- Single source of truth for the application version across the solution and packaging -->
+    <Version>0.1.0-alpha.1</Version>
+
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Deterministic>true</Deterministic>
+
+    <!-- XML documentation is mandatory for all public/protected members (see AGENTS.md). -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+
+    <AnalysisLevel>latest</AnalysisLevel>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+
+    <Company>WinRelay Contributors</Company>
+    <Product>WinRelay</Product>
+    <Copyright>Copyright © WinRelay Contributors</Copyright>
+  </PropertyGroup>
+</Project>

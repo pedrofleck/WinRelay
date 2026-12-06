@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>WinRelay.Rpc</RootNamespace>
+    <AssemblyName>WinRelay.Rpc</AssemblyName>
+    <Description>Transmission RPC client library supporting JSON-RPC 2.0 (4.1+) and legacy 3.x/4.0.x dialects.</Description>
+  </PropertyGroup>
+
+</Project>

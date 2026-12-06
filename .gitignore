@@ -1,0 +1,47 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+ARM64/
+[Aa]pp[Pp]ackages/
+BundleArtifacts/
+*.msix
+*.appx
+*.appxbundle
+*.msixbundle
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+
+# Misc
+*.log
+TestResults/
+*.pfx
+
+# Publish & local artifacts
+publish/
+artifacts/
+local/
+RELEASE_NOTES_*.md
+.dotnet_cli/
+
+# Bundled / downloaded transmission-daemon binaries (keep out of Git)
+daemon-bin/

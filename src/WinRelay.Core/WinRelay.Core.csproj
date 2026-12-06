@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>WinRelay.Core</RootNamespace>
+    <AssemblyName>WinRelay.Core</AssemblyName>
+    <Description>Core domain services, torrent store, Bencode parser, and local Transmission daemon lifecycle management.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WinRelay.Rpc\WinRelay.Rpc.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "WinRelay (Unpackaged)": {
+      "commandName": "Project",
+      "nativeDebugging": false
+    },
+    "WinRelay (Package)": {
+      "commandName": "MsixPackage",
+      "nativeDebugging": false
+    }
+  }
+}

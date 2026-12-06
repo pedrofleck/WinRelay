@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+
+  <!-- ===================== Application ===================== -->
+  <data name="AppDisplayName" xml:space="preserve"><value>WinRelay</value></data>
+  <data name="AppDescription" xml:space="preserve"><value>Um cliente Fluent 2 moderno e minimalista para o Transmission.</value></data>
+  <data name="AppTitleBarText.Text" xml:space="preserve"><value>WinRelay</value></data>
+
+  <!-- ===================== Starter Bootstrap ===================== -->
+  <data name="BootstrapTitle.Text" xml:space="preserve"><value>WinRelay</value></data>
+  <data name="BootstrapSubtitle.Text" xml:space="preserve"><value>Base do repositório pronta — comece pela Etapa 1 em AGENTS.md.</value></data>
+</root>

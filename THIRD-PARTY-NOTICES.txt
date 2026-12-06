@@ -1,0 +1,25 @@
+NOTICES AND INFORMATION
+Do Not Translate or Localize
+
+WinRelay incorporates or interfaces with material from third parties. The original
+copyright notices and licenses are set forth below.
+
+------------------------------------------------------------------------
+1. Transmission - https://transmissionbt.com/
+   https://github.com/transmission/transmission
+------------------------------------------------------------------------
+Copyright 2005-2026. All code is copyrighted by the respective authors.
+Licensed under the GNU GPLv2, GNU GPLv3, or any future license endorsed
+by Mnemosyne LLC. See docs/transmission/COPYING and LICENSE.
+
+------------------------------------------------------------------------
+2. Windows App SDK & WinUI 3 - https://github.com/microsoft/WindowsAppSDK
+------------------------------------------------------------------------
+Copyright (c) Microsoft Corporation. All rights reserved.
+Licensed under the MIT License.
+
+------------------------------------------------------------------------
+3. CommunityToolkit.Mvvm - https://github.com/CommunityToolkit/dotnet
+------------------------------------------------------------------------
+Copyright (c) .NET Foundation and Contributors.
+Licensed under the MIT License.
